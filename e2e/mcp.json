@@ -1,0 +1,1 @@
+{"mcpServers":{"proteus":{"command":"PATH_TO_PYTHON","args":["-X","utf8","-m","proteus_mcp","serve"],"env":{"PROTEUS_MCP_BACKGROUND":"0"}}}}
